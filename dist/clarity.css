@@ -1,0 +1,31 @@
+/* V9 / one ambient backdrop and clear, native-resolution interfaces. */
+html{background:#070e20}body{background-color:#070e20;background-image:radial-gradient(ellipse at 8% 25%,#17346b85,transparent 64%),radial-gradient(ellipse at 95% 80%,#21488970,transparent 62%);background-attachment:fixed;background-size:100vw 100vh;background-repeat:no-repeat}
+#home-page,#content-page,.visual-page{background:transparent!important}
+#home-page>.section,#home-page>.funded-explainer,#home-page>.token-section,#home-page>.execution-section,.visual-section,.visual-details,.lab-section,.product-film,.route-film,.token-product-stage,.visual-next,.closing,.closing-section,.footer{background:transparent!important}
+/* Fade ambient film lighting on every edge instead of painting a section rectangle. */
+.stage-scenery{background:radial-gradient(ellipse at var(--light-x,50%) var(--light-y,35%),#477bff16,transparent 70%);mask-image:linear-gradient(transparent,#000 18%,#000 82%,transparent)}
+.visual-hero:not(.funded-editorial):not(.token-editorial){background:transparent!important}.preview-theatre:after{background:#02071380}
+/* Text is rendered as HTML/SVG, not a resized bitmap. Avoid persistent compositing and optical overlays over screen content. */
+.platform-device,.route-device,.trading-shell,.staking-screen{will-change:auto!important}
+.platform-device:after,.route-device:after{display:none}.route-shot{transform:none}.platform-screen{font-family:'General Sans',Arial,sans-serif;color:#f4f7ff;transition:none;-webkit-font-smoothing:auto;text-rendering:optimizeLegibility}
+.platform-screen svg,.trading-shell svg{shape-rendering:geometricPrecision}
+.preview-layer.primary{filter:none!important}.preview-layer{backface-visibility:visible}
+/* Keep glass on the chassis; reduce blur underneath fine text and charts. */
+.staking-screen,.journey-account,.wallet-card,.staking-sidecar{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+.execution-panel:after{background:none!important;box-shadow:inset 0 0 0 3px #d9eaff04}
+:is(.execution-panel,.staking-screen,.staking-sidecar,.visual-steps,.payout-preview,.spending-app,.journey-console,.risk-console,.stake-console,.reward-console,.fee-ticket,.journey-account,.wallet-card) :is(p,small,label,dt,dd,li,span,b,i,output){color:#f0f5ff!important}
+:is(.execution-panel,.staking-screen,.staking-sidecar,.visual-steps,.payout-preview,.spending-app,.journey-console,.risk-console,.stake-console,.reward-console,.fee-ticket,.journey-account,.wallet-card) :is(h3,h4,strong){color:#fff!important}
+.staking-benefits i,.stake-wallet>i,.execution-panel .panel-title>i,.execution-panel .wallet-preview>i{color:#fff!important;background:linear-gradient(135deg,#b7d3ff38,#6a94dd20)!important;border:1px solid #bcd6ff55;box-shadow:inset 0 1px #e4efff33}
+.staking-screen .panel-title,.staking-screen .staking-footer{background:#1b2c4899!important;border-color:#9ebbe133}
+.staking-balance>span,.staking-footer,.staking-footer a,.staking-benefits b,.panel-title>span{color:#edf4ff!important}
+.execution-panel .routing-row,.execution-panel .routing-row b,.execution-panel>small,.execution-panel .wallet-preview small{color:#f1f6ff!important}
+:is(.visual-details,.lab-insights,.exit-track,.funded-explainer,.token-copy,.execution-copy) p{color:#e5eefc!important}
+.platform-screen :is(small,p,label,dt,dd,th,td),.platform-screen .platform-toplinks,.platform-screen .workspace-sidebar,.platform-screen .platform-status,.platform-screen .panel-title,.platform-screen .chart-tools{color:#eaf1ff!important}
+.platform-screen .positive,.trading-shell .positive{color:#b9caff!important}.platform-screen .negative,.trading-shell .negative{color:#ffb8af!important}
+.trading-shell :is(small,label),.trading-shell .watchlist-label,.trading-shell .book-labels,.trading-shell .time-axis{color:#dce8ff!important}
+.platform-toplinks,.platform-status,.chart-tools,.mobile-chapter{font-size:11px}.platform-screen .token-table td,.platform-screen .token-table th{font-size:12px}
+.journey-tabs button,.reward-tabs button,.utility-switcher button,.journey-steps button{color:#e0ebff}.journey-tabs button[aria-pressed=true],.reward-tabs button[aria-pressed=true]{color:white;background:#91b3f335}.utility-switcher button.active{color:#102448!important}
+.risk-plot text{fill:#e0eaff}.risk-plot .risk-floor{stroke:#e7a79c}.risk-explanation b{color:#fff!important}.breached .risk-explanation b{color:#ffc5b9!important}
+.reward-view p,.fee-controls p,.lab-note,.fine-print{color:#d4e2f8!important}.lab-note,.fine-print{opacity:1!important}
+@media(max-width:600px){body{background-attachment:fixed;background-size:100vw 100vh;background-repeat:no-repeat}.platform-screen .token-table td,.platform-screen .token-table th{font-size:11px}}
+@media(min-width:1500px){.product-perspective,.route-perspective{width:min(1480px,90vw)}.platform-screen{font-size:12px}.platform-top{min-height:46px}.platform-screen .platform-toplinks{font-size:12px}}

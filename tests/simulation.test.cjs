@@ -1,0 +1,4 @@
+const assert=require('node:assert/strict'),vm=require('node:vm'),fs=require('node:fs');const c={window:{}};vm.runInNewContext(fs.readFileSync('dist/simulation.js','utf8'),c);const s=c.window.ProfitiaSim;
+assert.equal(s.risk(-1250).breached,true);assert.equal(s.risk(-1200).remaining,50);assert.equal(s.risk(-1500).remaining,0);assert.equal(s.risk(2000).qualified,true);
+for(const v of [10000,100000,1000000])for(const d of [0,20,50]){const f=s.fees(v,d);assert.ok(Math.abs(f.after+f.saving-f.base)<1e-8);assert.ok(f.after>=0);}
+let st={wallet:10000,staked:0,pending:0};st=s.stake(st,2500);assert.equal(st.wallet,7500);st=s.stake(st,99999);assert.equal(st.staked,10000);st=s.requestUnstake(st);assert.equal(st.pending,10000);assert.equal(st.staked,0);st=s.release(st);assert.equal(st.wallet,10000);assert.equal(st.pending,0);assert.equal(s.payout(1000,80),800);assert.equal(s.payout(-500,80),0);console.log('PASS risk boundaries, fee arithmetic, payout and staking conservation');

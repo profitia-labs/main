@@ -1,0 +1,8 @@
+tmp/
+review/*
+!review/Profitia-v10.html
+.openai/
+.DS_Store
+.env
+.env.*
+node_modules/
