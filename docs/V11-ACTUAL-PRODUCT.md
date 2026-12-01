@@ -23,3 +23,11 @@ Scroll-driven rotation reads the current page position directly; an independent 
 Browser checks used paced and rapid wheel gestures in both directions. 312 sampled positions had no mismatch between scroll progress and active chapter. All three chapters appeared in both directions at both speeds; no sampled pinned dashboard was outside the viewport. Slow passes showed all three flat reading positions. This verifies sequencing and pinning, not a universal frame-rate guarantee on every device.
 
 A finer rapid-scroll repeat (25ms between DOM samples) captured all three flat reading positions in both directions, with zero active-chapter mismatches and zero offscreen pinned dashboards.
+
+## Latest visual updates
+
+- Text-only navbar wordmark; extruded blue P in the hero with an opaque silver orbital crystal that keeps its center clear.
+- Platform-matched black surfaces, white text and blue gradient buttons, defined in `dist/platform-theme.css`.
+- Shared space background across routes with 340 independently twinkling stars on desktop and 170 on narrow screens. Stars start at staggered illuminated phases and relocate only after fading out.
+- Star animations pause with the page motion control and when the tab is hidden. The transient star field is hidden for reduced-motion preferences.
+- Updated source and standalone V11 export; V10 unchanged.

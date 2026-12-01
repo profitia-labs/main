@@ -1,0 +1,39 @@
+/* Colors sampled from the live Profitia platform, 1 December 2026. */
+:root{--platform-black:#000;--platform-panel:#05070e;--platform-blue:#1e3a8a;--platform-bright:#254edb;--platform-link:#3b5fc7;--platform-text:#fff;--platform-muted:#dadada}
+html,body{background:#000!important;color:#fff}
+body{background-image:radial-gradient(ellipse at 85% 22%,#1e3a8a16,transparent 58%)!important}
+.header{background:#000f!important;border-bottom-color:#1e3a8a59!important}
+.header nav a{color:#dadada}.header nav a:hover,.header nav a.active{color:#fff}
+.brand>span,.hero h1 span,.closing h2 span{color:#3b5fc7}
+h1,h2,h3,h4{color:#fff}p{color:#dadada}
+.button:not(.secondary),.button.white,.capture-expand,.capture-close{background:linear-gradient(135deg,#254edb,#1e3a8a)!important;border:1px solid #3b5fc799!important;color:#fff!important;box-shadow:inset 0 1px 0 #ffffff17}
+.button:hover,.capture-expand:hover{background:linear-gradient(135deg,#3b5fc7,#254edb)!important;box-shadow:0 6px 25px #1e3a8a40}
+.button.secondary{background:#05070e!important;border-color:#3b5fc780!important;color:#fff}
+.page-progress,.film-chapters button i,.route-chapters button i{background:#3b5fc7!important}
+.hero,.visual-hero,.funded-editorial,.token-editorial{background-color:transparent!important}
+.liquid-host{opacity:.07!important}.stage-scenery{opacity:.35}.preview-theatre:after{background:#0009}
+.hero .wire-grid{opacity:.12}.hero-description,.visual-hero>p,.film-caption p,.route-scene-caption p{color:#dadada!important}
+.execution-panel,.staking-screen,.staking-sidecar,.visual-steps article,.payout-preview,.spending-app,.journey-console,.risk-console,.stake-console,.reward-console,.fee-ticket,.journey-account,.wallet-card,.depth-panel{background:linear-gradient(135deg,#ffffff08,transparent 60%),#05070e!important;border-color:#1e3a8a80!important;border-top-color:#3b5fc780!important;box-shadow:inset 0 1px 1px #ffffff18,0 20px 55px #0009!important}
+.platform-device,.route-device,.trading-shell{background:#05070e!important;border-color:#3b5fc780!important;box-shadow:0 0 0 4px #05070e,0 0 0 5px #1e3a8a80,0 25px 65px #000b!important}
+.authentic-host .capture-caption,.capture-dialog>header,.capture-dialog>footer{background:#05070e!important;border-color:#1e3a8a73;color:#fff}
+.hero-hud,.hud,.staking-balance,.staking-footer,.panel-title,.stake-wallet,.stake-journey,.simulation-panel{background-color:#05070e!important;border-color:#1e3a8a73!important}
+.footer{border-top-color:#1e3a8a59}.footer p,.footer a{color:#dadada}.eyebrow{color:#dadada}
+.tag,.demo-pill,.utility-pills span{background:#0f1f4a!important;border-color:#1e3a8a!important;color:#dadada!important}
+::selection{background:#254edb;color:#fff}
+
+/* Shared space atmosphere: one continuous layer behind every route and section. */
+body{isolation:isolate;background-image:none!important}
+body::before,body::after{content:'';position:fixed;pointer-events:none;z-index:-1;inset:-8%;}
+body::before{background:radial-gradient(ellipse at 82% 18%,#1e3a8a4a,transparent 48%),radial-gradient(ellipse at 10% 70%,#10225466,transparent 51%),radial-gradient(ellipse at 65% 85%,#254edb1c,transparent 42%),linear-gradient(125deg,#000 15%,#030711 52%,#000 85%);animation:space-drift 45s ease-in-out infinite alternate;will-change:transform}
+body::after{display:none}
+#home-page,#content-page,.visual-page,.hero,.visual-hero,.route-hero,.product-film,.route-film,.token-product-stage,.cinematic-cards,.route-card-film,.section,.visual-section,.visual-details,.lab-section,.visual-next,.closing,.closing-section,.footer{background:transparent!important}
+.liquid-host{opacity:.055!important}.funded-photograph{opacity:.35}.stage-scenery{opacity:.22}
+@keyframes space-drift{from{transform:translate3d(-1%,-1%,0) scale(1.02)}to{transform:translate3d(2%,2%,0) scale(1.07)}}
+@keyframes star-drift{from{transform:translate3d(0,0,0)}to{transform:translate3d(-22px,28px,0)}}
+body.paused::before,body.paused::after,body.motion-minimal::before,body.motion-minimal::after{animation-play-state:paused}
+@media(prefers-reduced-motion:reduce){body::before,body::after{animation:none;will-change:auto}}
+@media(max-width:900px){body::after{background-size:1200px 825px;opacity:.7}body::before{animation:none;will-change:auto}}
+/* Sparse transient stars fade completely before moving to a fresh position. */
+.space-twinkles{position:fixed;inset:0;pointer-events:none;z-index:-1;overflow:hidden}
+.space-twinkles i{position:absolute;display:block;border-radius:50%;background:#d5e0ff;box-shadow:0 0 4px #a4bcff65;opacity:0}
+@media(prefers-reduced-motion:reduce){.space-twinkles{display:none}}

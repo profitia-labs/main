@@ -19,7 +19,8 @@ type_css=(source/'typography.css').read_text()
 type_css=re.sub(r"url\(['\"]?(assets/[^'\")]+)['\"]?\)",lambda m:'url('+data_url(source/m[1])+')',type_css)
 html=html.replace('<link rel="stylesheet" href="typography.css">','<style>'+type_css+'</style>')
 html=html.replace('<link rel="stylesheet" href="product-previews.css">','<style>'+(source/'product-previews.css').read_text()+'</style>')
-for script in ['assets/vendor/gsap.min.js','assets/vendor/ScrollTrigger.min.js','assets/vendor/lenis.min.js','app.js','choreography.js','product-captures.js','product-previews.js','visual-pages.js','routes.js','motion.js','experience.js','cinematic.js','liquid.js','v6.js','simulation.js','depth-pages.js']:
+html=html.replace('<link rel="stylesheet" href="platform-theme.css">','<style>'+(source/'platform-theme.css').read_text()+'</style>')
+for script in ['assets/vendor/gsap.min.js','assets/vendor/ScrollTrigger.min.js','assets/vendor/lenis.min.js','app.js','choreography.js','product-captures.js','product-previews.js','visual-pages.js','routes.js','motion.js','experience.js','cinematic.js','liquid.js','stars.js','v6.js','simulation.js','depth-pages.js']:
     js=(source/script).read_text().replace('</script','<\\/script')
     # Source-map annotations are unnecessary for an offline review artifact.
     js=re.sub(r'//# sourceMappingURL=.*','',js)
