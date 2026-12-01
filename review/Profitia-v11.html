@@ -286,6 +286,13 @@ body.paused::before,body.paused::after,body.motion-minimal::before,body.motion-m
 .space-twinkles{position:fixed;inset:0;pointer-events:none;z-index:-1;overflow:hidden}
 .space-twinkles i{position:absolute;display:block;border-radius:50%;background:#d5e0ff;box-shadow:0 0 4px #a4bcff65;opacity:0}
 @media(prefers-reduced-motion:reduce){.space-twinkles{display:none}}
+/* Match the live platform: 8px panels / primary controls, 4–6px compact UI. */
+.execution-panel,.staking-screen,.staking-sidecar,.visual-steps article,.payout-preview,.spending-app,.journey-console,.risk-console,.stake-console,.reward-console,.fee-ticket,.journey-account,.wallet-card,.depth-panel,.payout-receipt,.detail-card,.discovery-card,.simulation,.capital-plane,.reward-core,.capture-dialog,dialog,.preview-layer,.preview-layer>.platform-screen,.platform-device,.platform-screen,.route-device,.route-shot,.route-shot>.asset-mount,.route-shot .platform-screen.leased-asset,.trading-shell{border-radius:8px!important}
+.platform-device:before,.platform-device:after,.route-device:after,.device-edge{border-radius:8px!important}
+.button,.capture-expand,.capture-close,.card-controls button,.faq-filter,.utility-switcher button,.route-motion-control,.lab-button,.journey-tabs button,.reward-tabs button,.sim-direction button,.header nav{border-radius:8px!important}
+.tag,.status-badge,.account-tag,.lab-badge,.sim-badge,.utility-pills span,.stake-wallet>b,.demo-pill{border-radius:4px!important}
+.execution-panel .routing-path span,.execution-panel .wallet-preview,.route-node,.staking-benefits i,.spending-transactions i,.risk-presets button,.lab-reset,.lab-secondary{border-radius:6px!important}
+.platform-top{border-radius:7px 7px 0 0!important}.platform-status{border-radius:0 0 7px 7px!important}
 </style><!-- Third-party notices
 Clash Display and General Sans by Indian Type Foundry, via Fontshare. License: https://www.fontshare.com/licenses .
 
