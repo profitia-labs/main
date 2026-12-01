@@ -1,12 +1,12 @@
-# Profitia — V10 landing page
+# Profitia — V11 landing page
 
 Cinematic frontend prototype with eight client-side pages, interactive trading dashboards, scroll-driven 3D scenes, funded-account demos, token staking demos and a card concept.
 
 ## Open the standalone version
 
-Download [`review/Profitia-v10.html`](review/Profitia-v10.html) and open it in a modern browser. Fonts, images, libraries and scripts are embedded; no installation or internet connection is required.
+Download [`review/Profitia-v11.html`](review/Profitia-v11.html) and open it in a modern browser. Fonts, images, libraries and scripts are embedded; no installation or internet connection is required.
 
-V10 uses **Clash Display** for headings and **General Sans** for interface and body text, with the latest readability improvements. Earlier versions remain preserved locally and are not included in this repository.
+V11 uses **Clash Display** for headings and **General Sans** for interface and body text, with the latest readability improvements. V10 is preserved unchanged in `review/Profitia-v10.html`. V11 adds real captured Profitia interfaces: Discover, Trade and Multiscreen, plus the separate funded preview.
 
 ## Edit and preview
 
@@ -36,4 +36,4 @@ node --test tests/*.test.cjs
 
 Third-party notices are retained in the source files and embedded HTML. Fonts: Clash Display and General Sans by Indian Type Foundry via Fontshare. Animation libraries: GSAP/ScrollTrigger, Lenis and Three.js. Card model: MOTION/LAB, CC0. Studio HDRI: Poly Haven, CC0. Photograph: lonely blue via Unsplash.
 
-This is a frontend concept with illustrative data. It does not execute trades, connect wallets or process payments. Funded accounts and card availability are concepts; commercial terms remain subject to confirmation. No public deployment is configured.
+This is a frontend concept with dated product captures and illustrative simulations. It does not execute trades, connect wallets or process payments. Funded accounts and card availability are concepts; commercial terms remain subject to confirmation. No public deployment is configured.

@@ -6,3 +6,5 @@ review/*
 .env
 .env.*
 node_modules/
+!review/Profitia-v11.html
+__pycache__/

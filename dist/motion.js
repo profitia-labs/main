@@ -5,7 +5,7 @@ if(!window.gsap||!window.ScrollTrigger)return;
 gsap.registerPlugin(ScrollTrigger);ScrollTrigger.config({ignoreMobileResize:true});
 function teardown(){if(context){context.revert();context=null;}if(lenis){lenis.destroy();lenis=null;window.profitiaLenis=null;}if(ticker){gsap.ticker.remove(ticker);ticker=null;}}
 function configure(){teardown();document.body.classList.toggle('motion-minimal',minimal);const home=!document.getElementById('home-page').hidden;const mobile=innerWidth<=600;
- if(!minimal&&!('ontouchstart' in window)){lenis=new Lenis({duration:1.08,smoothWheel:true,syncTouch:false,anchors:false,prevent:node=>node.tagName==='DIALOG'});window.profitiaLenis=lenis;lenis.on('scroll',ScrollTrigger.update);ticker=time=>lenis.raf(time*1000);gsap.ticker.add(ticker);gsap.ticker.lagSmoothing(0);}
+ if(!minimal&&!('ontouchstart' in window)){lenis=new Lenis({duration:1.08,smoothWheel:true,syncTouch:false,anchors:false,prevent:node=>!!node.closest('dialog')});window.profitiaLenis=lenis;lenis.on('scroll',ScrollTrigger.update);ticker=time=>lenis.raf(time*1000);gsap.ticker.add(ticker);gsap.ticker.lagSmoothing(0);}
  context=gsap.context(()=>{
  gsap.to('.page-progress',{scaleX:1,ease:'none',scrollTrigger:{start:0,end:()=>ScrollTrigger.maxScroll(window),scrub:true}});
  if(minimal)return;

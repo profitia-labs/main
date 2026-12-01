@@ -18,7 +18,8 @@ html=html.replace('<link rel="stylesheet" href="clarity.css">','<style>'+(source
 type_css=(source/'typography.css').read_text()
 type_css=re.sub(r"url\(['\"]?(assets/[^'\")]+)['\"]?\)",lambda m:'url('+data_url(source/m[1])+')',type_css)
 html=html.replace('<link rel="stylesheet" href="typography.css">','<style>'+type_css+'</style>')
-for script in ['assets/vendor/gsap.min.js','assets/vendor/ScrollTrigger.min.js','assets/vendor/lenis.min.js','app.js','choreography.js','visual-pages.js','routes.js','motion.js','experience.js','cinematic.js','liquid.js','v6.js','simulation.js','depth-pages.js']:
+html=html.replace('<link rel="stylesheet" href="product-previews.css">','<style>'+(source/'product-previews.css').read_text()+'</style>')
+for script in ['assets/vendor/gsap.min.js','assets/vendor/ScrollTrigger.min.js','assets/vendor/lenis.min.js','app.js','choreography.js','product-captures.js','product-previews.js','visual-pages.js','routes.js','motion.js','experience.js','cinematic.js','liquid.js','v6.js','simulation.js','depth-pages.js']:
     js=(source/script).read_text().replace('</script','<\\/script')
     # Source-map annotations are unnecessary for an offline review artifact.
     js=re.sub(r'//# sourceMappingURL=.*','',js)
@@ -31,8 +32,8 @@ licenses=['Clash Display and General Sans by Indian Type Foundry, via Fontshare.
 for f in ['THREE-LICENSE.txt','LENIS-LICENSE.txt','SPACE-GROTESK-LICENSE.txt','REACT-BITS-LICENSE.txt','CARD-MODEL-LICENSE.txt']:
     licenses.append(f+'\n'+(source/'assets/vendor'/f).read_text())
 licenses.append('GSAP 3.14.2 and ScrollTrigger. Copyright GSAP. Standard no-charge license: https://gsap.com/standard-license . Original license notices are retained in the embedded distributions.')
-html=html.replace('</head>','<!-- Third-party notices\n'+'\n\n'.join(licenses).replace('--','—')+'\n-->\n</head>')
+html=html.replace('</head>','<!-- Third-party notices\n'+'\n\n'.join(licenses).replace('--','—')+'\n-->\n</head>',1)
 (root/'review').mkdir(exist_ok=True)
-for name in ['Profitia.html','Profitia-v10.html']:
+for name in ['Profitia.html','Profitia-v11.html']:
     out=root/'review'/name;out.write_text(html)
-print(f'Standalone v10: {len(html.encode()):,} bytes, 8 routes, embedded fonts and animation libraries.')
+print(f'Standalone v11: {len(html.encode()):,} bytes, 8 routes, embedded fonts and animation libraries.')
