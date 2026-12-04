@@ -5,22 +5,18 @@
 .authentic-view iframe{position:absolute;inset:0;border:0;transform-origin:top left;pointer-events:none;max-width:none;display:block;background:#000}
 .trading-shell.authentic-host{height:auto!important;display:block!important;aspect-ratio:auto!important}
 .platform-screen.authentic-host{display:flex;flex-direction:column;overflow:auto!important}
-.authentic-host .capture-caption{display:flex;align-items:center;justify-content:space-between;gap:15px;position:sticky;bottom:0;padding:12px 18px;background:#0b1222;border-top:1px solid #536c9c4a;font:500 12px/1.5 'General Sans',sans-serif;color:#dce7ff;z-index:2;flex-shrink:0;margin-top:auto}
-.capture-expand{font:600 12px/1.4 'General Sans',sans-serif;color:#fff;border:1px solid #7f9bca70;background:#263b61;padding:8px 13px;border-radius:20px;white-space:nowrap;cursor:pointer}
+.authentic-host .capture-caption{display:flex;align-items:center;justify-content:space-between;gap:15px;position:sticky;bottom:0;padding:12px 18px;background:#0b1222;border-top:1px solid #536c9c4a;font:500 12px/1.5 "General Sans",sans-serif;color:#dce7ff;z-index:2;flex-shrink:0;margin-top:auto}
+.capture-expand{font:600 12px/1.4 "General Sans",sans-serif;color:#fff;border:1px solid #7f9bca70;background:#263b61;padding:8px 13px;border-radius:20px;white-space:nowrap;cursor:pointer}
 .capture-expand:hover{background:#365387}.capture-expand:focus-visible{outline:2px solid #b5ceff;outline-offset:3px}
 .preview-layer .capture-caption{display:none}.preview-layer .authentic-host{overflow:hidden!important}
 .capture-dialog{width:min(1800px,96vw);max-width:96vw;max-height:94vh;padding:0;border:1px solid #7c94b55c;border-radius:18px;background:#050609;color:#edf3ff;box-shadow:0 40px 130px #000b}
 .capture-dialog::backdrop{background:#020612d9;backdrop-filter:blur(16px)}
 .capture-dialog>header,.capture-dialog>footer{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:18px 24px;background:#111b2c;position:sticky;z-index:2}
-.capture-dialog>header{top:0}.capture-dialog>footer{bottom:0;font:500 13px/1.5 'General Sans',sans-serif}
-.capture-dialog header strong{font:600 18px 'General Sans',sans-serif}.capture-dialog header span{display:block;font:500 12px/1.7 'General Sans',sans-serif;color:#bdcce6;margin-top:5px}
-.capture-close{background:#283c5b;border:1px solid #829fc06b;border-radius:25px;padding:9px 18px;font:600 13px 'General Sans',sans-serif;color:white;cursor:pointer}
+.capture-dialog>header{top:0}.capture-dialog>footer{bottom:0;font:500 13px/1.5 "General Sans",sans-serif}
+.capture-dialog header strong{font:600 18px "General Sans",sans-serif}.capture-dialog header span{display:block;font:500 12px/1.7 "General Sans",sans-serif;color:#bdcce6;margin-top:5px}
+.capture-close{background:#283c5b;border:1px solid #829fc06b;border-radius:25px;padding:9px 18px;font:600 13px "General Sans",sans-serif;color:white;cursor:pointer}
 .capture-dialog-scroll{overflow:auto;max-height:72vh}.capture-dialog-scroll .authentic-view{min-width:1100px}
 .capture-dialog footer a{color:#c6d7ff;font-weight:600;white-space:nowrap}
 @media(max-width:900px){.platform-screen.authentic-host{height:auto!important;overflow:hidden!important}.authentic-host .mobile-chapter{margin:0}.authentic-host .capture-caption{position:relative;font-size:10px;padding:12px;gap:8px}.capture-expand{font-size:11px;padding:8px 10px}.capture-dialog>header,.capture-dialog>footer{padding:14px;gap:12px}.capture-dialog>footer{align-items:flex-start;flex-direction:column;font-size:12px}.capture-dialog header span{max-width:220px}.capture-dialog-scroll{max-height:65vh}}
 /* Match the product's desktop aspect ratio so the chart and order controls fit together. */
-@media(min-width:901px){
- .product-perspective,.route-perspective{width:min(1480px,94vw,calc((100svh - 350px)*1.78))!important;height:auto!important;aspect-ratio:1.78;min-height:0!important;flex-shrink:0}
- .platform-screen.authentic-host{overflow:hidden!important}
- .platform-screen.authentic-host .authentic-view{max-height:calc(100% - 58px)}
-}
+@media(min-width:901px){.product-perspective,.route-perspective{width:min(1480px,94vw,calc((100svh - 350px)*1.78))!important;height:auto!important;aspect-ratio:1.78;min-height:0!important;flex-shrink:0}.platform-screen.authentic-host{overflow:hidden!important}.platform-screen.authentic-host .authentic-view{max-height:calc(100% - 58px)}}

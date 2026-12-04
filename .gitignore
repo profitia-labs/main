@@ -7,4 +7,7 @@ review/*
 .env.*
 node_modules/
 !review/Profitia-v11.html
+!review/Profitia-v12.html
 __pycache__/
+*.pyc
+.venv/

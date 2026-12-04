@@ -20,7 +20,7 @@
     const el = document.createElement('div');
     el.className = 'authentic-view capture-' + key;
     const frame = document.createElement('iframe');
-    frame.title = labels[key] + ' — captured Profitia interface, 1 December 2026';
+    frame.title = labels[key] + ' — captured Profitia interface, 4 December 2026';
     frame.setAttribute('sandbox','');
     frame.setAttribute('tabindex','-1');
     frame.setAttribute('scrolling','no');
@@ -38,7 +38,7 @@
     });
     host.append(view(key));
     const bar=document.createElement('div');bar.className='capture-caption';
-    const note=document.createElement('span');note.textContent=labels[key]+' · Captured 01 Dec 2026';
+    const note=document.createElement('span');note.textContent=labels[key]+' · Captured 04 Dec 2026';
     const expand=document.createElement('button');expand.type='button';expand.className='capture-expand';expand.dataset.capture=key;expand.textContent='Expand interface ↗';
     bar.append(note,expand);host.append(bar);
   }
@@ -49,7 +49,7 @@
   const fundedPreview=document.createElement('article');fundedPreview.className='platform-screen';fundedPreview.setAttribute('aria-label','Profitia funded accounts preview');install(fundedPreview,'funded');window.profitiaFundedPreview=fundedPreview;
   const dialog=document.createElement('dialog');dialog.className='capture-dialog';
   dialog.setAttribute('aria-label','Profitia captured interface');
-  dialog.innerHTML='<header><div><strong>Inside Profitia</strong><span>Captured product interface · 01 Dec 2026 · Not live trading</span></div><button type="button" class="capture-close" aria-label="Close interface preview">Close ×</button></header><div class="capture-dialog-scroll"></div><footer><span>Captured Profitia interfaces and charts · Not live market data.</span><a href="https://profitia-sepia.vercel.app/" target="_blank" rel="noopener noreferrer">Open Profitia app ↗</a></footer>';
+  dialog.innerHTML='<header><div><strong>Inside Profitia</strong><span>Captured product interface · 04 Dec 2026 · Not live trading</span></div><button type="button" class="capture-close" aria-label="Close interface preview">Close ×</button></header><div class="capture-dialog-scroll"></div><footer><span>Captured Profitia interfaces and charts · Not live market data.</span><a href="https://profitia-sepia.vercel.app/" target="_blank" rel="noopener noreferrer">Open Profitia app ↗</a></footer>';
   document.body.append(dialog);
   let returnFocus;
   document.addEventListener('click',event=>{
@@ -65,5 +65,7 @@
   // Detail-page leases and decorative hero clones share these same captured views.
   addEventListener('profitia-route',()=>requestAnimationFrame(sync));
   addEventListener('resize',()=>requestAnimationFrame(sync));
+  // Views cloned into route heroes after load must be fitted as well.
+  new MutationObserver(()=>requestAnimationFrame(sync)).observe(document.body,{childList:true,subtree:true});
   requestAnimationFrame(sync);
 })();

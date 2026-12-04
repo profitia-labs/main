@@ -1,25 +1,25 @@
-@font-face{font-family:'Clash Display';src:url('assets/clash-display-500.woff2') format('woff2');font-weight:500;font-style:normal;font-display:swap}
-@font-face{font-family:'Clash Display';src:url('assets/clash-display-600.woff2') format('woff2');font-weight:600;font-style:normal;font-display:swap}
-@font-face{font-family:'General Sans';src:url('assets/general-sans-400.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
-@font-face{font-family:'General Sans';src:url('assets/general-sans-500.woff2') format('woff2');font-weight:500;font-style:normal;font-display:swap}
-@font-face{font-family:'General Sans';src:url('assets/general-sans-600.woff2') format('woff2');font-weight:600;font-style:normal;font-display:swap}
-@font-face{font-family:'General Sans';src:url('assets/general-sans-700.woff2') format('woff2');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"Clash Display";src:url("assets/clash-display-500.woff2") format("woff2");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:"Clash Display";src:url("assets/clash-display-600.woff2") format("woff2");font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:"General Sans";src:url("assets/general-sans-400.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"General Sans";src:url("assets/general-sans-500.woff2") format("woff2");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:"General Sans";src:url("assets/general-sans-600.woff2") format("woff2");font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:"General Sans";src:url("assets/general-sans-700.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"Profitia Display";src:url("assets/profitia-display.woff2") format("woff2");font-weight:400;font-style:normal;font-display:block}
 /* V10: distinctive display type with readable interface typography. */
-body,button,input,select,textarea{font-family:'General Sans',Arial,sans-serif}
-h1,h2,h3,h4,h5,h6,.mobile-chapter h2{font-family:'Clash Display','General Sans',sans-serif;font-weight:500;letter-spacing:-.035em}
-.brand{font-family:'Clash Display',sans-serif;font-weight:600}
-.platform-screen,.platform-screen h3,.platform-screen h4,.eyebrow,.mobile-chapter p,svg text{font-family:'General Sans',Arial,sans-serif}
+body,button,input,select,textarea{font-family:"General Sans",Arial,sans-serif}
+/* Headings: Profitia Display (Michroma, capitals) everywhere. */
+h1,h2,h3,h4,h5,h6,.mobile-chapter h2{font-family:"Profitia Display","Clash Display",sans-serif;font-weight:400;font-synthesis:none;letter-spacing:.02em!important}
+.brand{font-family:"Clash Display",sans-serif;font-weight:600}
+.platform-screen,.platform-screen h3,.platform-screen h4,.eyebrow,.mobile-chapter p,svg text{font-family:"General Sans",Arial,sans-serif}
 .platform-screen,.lab-section output,.risk-metrics,.account-value{font-variant-numeric:tabular-nums}
-
-.hero h1,.visual-page h1,.v6-title{letter-spacing:-.025em!important;font-weight:500}
+.hero h1,.visual-page h1{letter-spacing:.02em!important;font-weight:400}
 .brand{letter-spacing:-.04em}
-
 /* V10 readability refinement: body copy and interface labels only. */
 p{font-weight:500}
 .hero-description p{font-size:24px}
 .visual-hero>p,.depth-edition .funded-editorial>p,.depth-edition .token-editorial>p{font-size:20px}
-.execution-copy>p,.funded-copy>p,.token-copy>p,.section-heading>p,.section-intro>p,.visual-section-title p,.lab-heading p{font-size:20px!important}
-.visual-details details p,.visual-steps p,.journey-content p,.payout-story p,.stake-form>p,.reward-view p,.lab-insights p,.exit-track p,.funded-explainer>div>p,.faq-preview details p,.faq-list details p,.route-intro p{font-size:18px;line-height:1.8}
+.execution-copy>p,.token-copy>p,.visual-section-title p,.lab-heading p{font-size:20px!important}
+.visual-details details p,.visual-steps p,.journey-content p,.payout-story p,.stake-form>p,.reward-view p,.lab-insights p,.exit-track p,.funded-explainer>div>p,.faq-list details p,.route-intro p{font-size:18px;line-height:1.8}
 .risk-explanation p{font-size:17px}
 .lab-note,.fine-print,.fee-controls p,.payout-body p{font-size:14px!important}
 :is(.trading-shell,.platform-screen,.staking-screen,.execution-panel,.journey-console,.risk-console,.stake-console,.reward-console,.fee-ticket,.wallet-card,.spending-app){font-weight:500}
@@ -36,14 +36,17 @@ p{font-weight:500}
 .staking-balance p{font-size:16px!important}.staking-benefits small{font-size:14px!important}.staking-benefits b{font-size:16px}.staking-footer{font-size:12px!important}
 .execution-panel>small,.execution-panel .wallet-preview small{font-size:15px!important}.execution-panel .routing-row{font-size:16px!important}.execution-panel .routing-row b{font-size:15px!important;font-weight:500}
 .lab-section label{font-size:16px}.account-rows>div,.stake-review>div,.reward-ledger{font-size:14px}.stake-review b{font-size:13px}.wallet-card>small,.risk-metrics small{font-size:15px}
-@media(max-width:600px){
- .hero-description p{font-size:19px}
- .visual-hero>p,.depth-edition .funded-editorial>p,.depth-edition .token-editorial>p,.execution-copy>p,.funded-copy>p,.token-copy>p,.section-heading>p,.section-intro>p,.visual-section-title p,.lab-heading p{font-size:18px!important}
- .visual-details details p,.visual-steps p,.journey-content p,.payout-story p,.stake-form>p,.reward-view p,.lab-insights p,.exit-track p,.funded-explainer>div>p,.faq-preview details p,.faq-list details p,.route-intro p{font-size:17px}
- .market-row{font-size:10px}.market-name b{font-size:11px}.market-name small{font-size:9px!important}
- .execution-panel .routing-row{font-size:14px!important}.execution-panel .routing-row b,.execution-panel>small,.execution-panel .wallet-preview small{font-size:13px!important}
- .account-rows>div,.stake-review>div{font-size:12px}.wallet-card>small,.risk-metrics small{font-size:13px}
-}
+@media(max-width:600px){.hero-description p{font-size:19px}.visual-hero>p,.depth-edition .funded-editorial>p,.depth-edition .token-editorial>p,.execution-copy>p,.token-copy>p,.visual-section-title p,.lab-heading p{font-size:18px!important}.visual-details details p,.visual-steps p,.journey-content p,.payout-story p,.stake-form>p,.reward-view p,.lab-insights p,.exit-track p,.funded-explainer>div>p,.faq-list details p,.route-intro p{font-size:17px}.market-row{font-size:10px}.market-name b{font-size:11px}.market-name small{font-size:9px!important}.execution-panel .routing-row{font-size:14px!important}.execution-panel .routing-row b,.execution-panel>small,.execution-panel .wallet-preview small{font-size:13px!important}.account-rows>div,.stake-review>div{font-size:12px}.wallet-card>small,.risk-metrics small{font-size:13px}}
 /* Keep every row accessible when larger labels exceed a fixed-height screen. */
 .discover-main,.funded-main,.perps-chart-panel,.token-inspector{overflow-y:auto;scrollbar-width:thin;scrollbar-color:#627ca9 #10131b;overscroll-behavior:contain}
 .film-caption p{font-size:16px;font-weight:500}
+/* V18: Michroma headings. A hairline stroke gives its single weight a little more body at heading sizes. */
+h1,h2,h3,h4,h5,h6,.mobile-chapter h2{-webkit-text-stroke:.012em currentColor}
+/* Michroma is wide: on phones the two headings with the longest words step down so they fit the screen. */
+@media (max-width:600px){.token-copy h2,.route-card-title h2{font-size:clamp(26px,8.2vw,38px)}}
+/* The card page's light studio section: Michroma's finer strokes need dark ink to read on the pale backdrop. */
+.route-card-title h2{color:#10172f;-webkit-text-stroke-color:#10172f}
+/* The hero headline stays clear of the crystal: Michroma runs wider than the previous face. */
+@media (min-width:901px){.hero h1{font-size:clamp(46px,5.3vw,96px)!important;max-width:9.4em}}
+/* Home card section: the heading sits on the light studio backdrop, in black. */
+.card-heading h2{color:#05070d;-webkit-text-stroke-color:#05070d}

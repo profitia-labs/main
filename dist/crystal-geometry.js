@@ -1,0 +1,7 @@
+// The crystal P as a cut gem: front facets from the facet layout traced on the logo artwork
+// (scripts/hero-facets.py, triangulated with heights by scripts/crystal-mesh.py). The outline and the hole are
+// knife edges at z = 0; the back is the front turned over. Units: the artwork's height is 1000, centred, y up, z toward the viewer.
+export const FRONT=[[-397,479,0],[177,486,0],[396,254,0],[255,-54,0],[-71,-166,0],[-211,-486,0],[-322,-179,0],[-219,307,170],[-43,375,135],[76,312,170],[189,245,170],[209,75,170],[-18,-34,170],[-211,-200,170],[-138,-295,120],[-140,250,0],[40,254,0],[75,245,0],[130,200,0],[134,120,0],[61,62,0],[-135,62,0],[1,61,0]];
+export const TRIS=[[5,14,13],[14,4,21],[13,6,5],[4,14,5],[13,21,7],[13,14,21],[8,0,7],[6,13,0],[15,7,21],[15,16,9],[7,15,9],[12,21,4],[12,22,21],[22,20,21],[7,0,13],[0,8,1],[4,3,12],[22,12,20],[20,11,19],[20,12,11],[11,3,2],[18,19,10],[3,11,12],[10,19,11],[16,17,9],[9,17,10],[9,1,8],[1,10,2],[10,1,9],[2,10,11],[17,18,10],[8,7,9]];
+export const COLOURS=[0x0b1578,0x0b145c,0x23188d,0x0f1c97,0x2045db,0x0d218d,0x1935bd,0x16157d,0x1d37d5,0x0a105a,0x070d49,0x17167f,0x4764fb,0x4654b7,0x161478,0x3f31dd,0x0b1978,0x2b37ed,0x5362fb,0x3c4af6,0x134ac8,0x241fa5,0x111baf,0x201ca5,0x17157d,0x151072,0x9d8efb,0x476dfc,0x95b7fd,0x609ffa,0x2718a8,0x3656f9];   // per triangle, sampled from the logo artwork
+export const GLINTS=[7, 9, 10, 11, 12, 8, 1, 2];   // corners that catch the light
